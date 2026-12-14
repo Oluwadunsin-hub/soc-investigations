@@ -16,6 +16,8 @@ Public scanners were blocked by Cloudflare. A Nigerian IP with an Android user a
 
 ## 2. The Lure
 
+<img src="images/01-sms-lure.png" width="300" alt="SMS lure with account digits hidden">
+
 ```
 Account:234****3340 Received: NGN.360,444 Days Position-Dtd:9/12,2026 FA BAL
 Bal:NGN.620,771. Click to view: hxxps://bit[.]ly/4CW0IFo?40
@@ -26,6 +28,10 @@ Bal:NGN.620,771. Click to view: hxxps://bit[.]ly/4CW0IFo?40
 - **Forced click:** the only way to "view" the alert is the link.
 
 ## 3. Redirect Chain
+
+![VirusTotal detections](images/03-virustotal-detections.png)
+
+![urlscan.io Cloudflare block page](images/04-urlscan-blocked.png)
 
 ```
 bit[.]ly/4CW0IFo?40
@@ -51,6 +57,8 @@ A valid HTTPS certificate only proves domain control. It says nothing about trus
 
 ## 5. Page Behavior
 
+<img src="images/05-landing-gift-pack.png" width="300" alt="Lucky Spin gift pack landing page">
+
 - HTML title is "Welcome". The tab shows "Lucky Spin".
 - Landing text: "CONGRATULATIONS ... gift pack ... random reward NGN 1,000 to NGN 7,500" with a gift box to tap.
 - After the tap: a tiger-themed slot ("Win up to 2500x") with a demo balance of NGN 2,345 and a NGN 50 bet. The game folder is named `fortunetiger`.
@@ -58,6 +66,10 @@ A valid HTTPS certificate only proves domain control. It says nothing about trus
 - Thumbnail file names mimic well-known commercial slot titles (Sweet Bonanza, Big Bass, Super Ace, Fortune Gems, Mahjong Ways 2, Wild Bounty Showdown, Sugar Rush 1000).
 
 ## 6. Infrastructure Map
+
+![Network tab showing backend API calls](images/06-network-api-calls.png)
+
+![Debugger file tree showing game and asset hosts](images/07-debugger-sources.png)
 
 | Domain | Role |
 |---|---|
@@ -72,6 +84,8 @@ A valid HTTPS certificate only proves domain control. It says nothing about trus
 The game URL carries a per-session token. It is not recorded here.
 
 ## 7. Registration Data (WHOIS)
+
+![WHOIS output for the five domains](images/08-whois-output.png)
 
 | Domain | Role | Created (UTC) | Expires | Registrar | Name servers |
 |---|---|---|---|---|---|
@@ -93,6 +107,8 @@ Registration order: `e7af[.]com` (2024-12), `icecream9[.]xyz` (2026-01), `resour
 6. **Recent changes.** The registrar record of `cetgel[.]com` changed on 2026-12-11 and `icecream9[.]xyz` on 2026-12-13, after the scans. The reason is unknown.
 
 ## 8. Cloaking and Guardrails
+
+![curl output showing the Chinese-language redirect script](images/09-curl-zh-redirect.png)
 
 1. **Cloudflare filtering:** scanner locations (VirusTotal, urlscan from Austria) are blocked. A Nigerian mobile visitor gets the page.
 2. **Language check:** an inline script reads `navigator.languages` and redirects Chinese-language browsers to `403.html`.
