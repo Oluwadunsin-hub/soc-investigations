@@ -168,13 +168,13 @@ Registration order: `e7af[.]com` (2024-12), `icecream9[.]xyz` (2026-01), `resour
 
 ## 14. Reporting and Takedown
 
-| Date | Recipient | Subject | Reference | Status |
-|---|---|---|---|---|
-| 2026-12-14 | Cloudflare abuse (Phishing) | `www[.]cetgel[.]com` | Report ID `cc43fdb266351966` | Submitted |
-| 2026-12-14 | Cloudflare abuse (Phishing) | `e7af[.]com/sms/MmJdrn` | Report ID `6988394518dee708` | Submitted |
-| 2026-12-14 | Bitly Trust and Safety | `bit[.]ly/4CW0IFo?40` | Ticket `#2589582` | Submitted, under review |
+| 2026-12-14 | Cloudflare abuse (Phishing) | `www[.]cetgel[.]com` | Report ID `cc43fdb266351966` | No abusive content found (2026-12-15). Follow-up with evidence sent |
+| 2026-12-14 | Cloudflare abuse (Phishing) | `e7af[.]com/sms/MmJdrn` | Report ID `6988394518dee708` | No abusive content found (2026-12-15). Follow-up with curl evidence sent |
+
+- **Redirector check (2026-12-15 07:14 GMT, Nigerian IP, Android user agent):** `e7af[.]com/sms/MmJdrn` returned HTTP 302 to `www[.]cetgel[.]com/?sr=vip04`, which returned HTTP 200. The campaign was still live 6 days after the SMS.
 
 - Cloudflare reports were filed without sharing the reporter's name or contact details with the host or site owner.
+
 - **VirusTotal recheck (2026-12-14):** the `bit[.]ly` link still shows Gridinsoft Phishing and AILabs Suspicious. `cetgel[.]com` and `e7af[.]com` show no vendor flags. No change after 5 days, consistent with cloaking and low coverage.
 
 ## 15. Next Steps
@@ -190,6 +190,7 @@ Registration order: `e7af[.]com` (2024-12), `icecream9[.]xyz` (2026-01), `resour
 - Cloaking means a blocked scan is evidence, not an empty result.
 - Scan from a realistic victim profile (country, mobile user agent) inside an isolated lab.
 - Follow the full domain chain. The landing, API, asset and image hosts were four different domains.
+- Cloaked redirectors can pass a provider's review. Report the final destination and the link shortener as well, and include reproducible curl evidence.
 
 ---
 
