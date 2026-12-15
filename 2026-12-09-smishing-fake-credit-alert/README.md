@@ -1,9 +1,13 @@
 # Incident Report: Fake Credit Alert SMS Leading to an Online Casino Funnel
 
 **Analyst:** Ojo Joseph Oluwadunsin (@JosephOjoCyber)
+
 **Date:** 2026-12-09
+
 **Category:** Smishing (SMS phishing) with cloaked landing page
+
 **Verdict:** Malicious lure (high confidence). Final monetization flow not tested.
+
 **Tools:** VirusTotal, urlscan.io, isolated VirtualBox VM (Firefox DevTools, curl, dig)
 
 ---
