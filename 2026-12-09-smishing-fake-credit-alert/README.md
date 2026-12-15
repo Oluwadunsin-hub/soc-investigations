@@ -168,15 +168,15 @@ Registration order: `e7af[.]com` (2024-12), `icecream9[.]xyz` (2026-01), `resour
 
 ## 14. Reporting and Takedown
 
+| Date | Recipient | Subject | Reference | Status |
+|---|---|---|---|---|
 | 2026-12-14 | Cloudflare abuse (Phishing) | `www[.]cetgel[.]com` | Report ID `cc43fdb266351966` | No abusive content found (2026-12-15). Follow-up with evidence sent |
 | 2026-12-14 | Cloudflare abuse (Phishing) | `e7af[.]com/sms/MmJdrn` | Report ID `6988394518dee708` | No abusive content found (2026-12-15). Follow-up with curl evidence sent |
-
-- **Redirector check (2026-12-15 07:14 GMT, Nigerian IP, Android user agent):** `e7af[.]com/sms/MmJdrn` returned HTTP 302 to `www[.]cetgel[.]com/?sr=vip04`, which returned HTTP 200. The campaign was still live 6 days after the SMS.
+| 2026-12-14 | Bitly Trust and Safety | `bit[.]ly/4CW0IFo?40` | Ticket `#2589582` | Submitted, under review |
 
 - Cloudflare reports were filed without sharing the reporter's name or contact details with the host or site owner.
-
 - **VirusTotal recheck (2026-12-14):** the `bit[.]ly` link still shows Gridinsoft Phishing and AILabs Suspicious. `cetgel[.]com` and `e7af[.]com` show no vendor flags. No change after 5 days, consistent with cloaking and low coverage.
-
+- **Redirector check (2026-12-15 07:14 GMT, Nigerian IP, Android user agent):** `e7af[.]com/sms/MmJdrn` returned HTTP 302 to `www[.]cetgel[.]com/?sr=vip04`, which returned HTTP 200. The campaign was still live 6 days after the SMS.
 ## 15. Next Steps
 
 - Search urlscan.io and VirusTotal for other sites that contact `mvwhp[.]club` or use `GTM-M3NJ7PPM`, to find sister front ends.
